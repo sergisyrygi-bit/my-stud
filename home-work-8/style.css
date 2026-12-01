@@ -156,6 +156,7 @@
     display: flex;
     flex-direction: column;
     gap: 10px ;
+    max-width: 100%;
 }
 .section-ul__item-title{
     font-family: var(--font-main);
@@ -276,26 +277,29 @@
         font-size: 32px;
     }
 }
-.nav__checkbox,
-.nav__toggle{
+.nav-menu {
     display: none;
 }
+
+.nav__toggle {
+    display: none;
+}
+
+.nav_desktop {
+    display: flex;
+}
+
 @media(max-width: 420px){
     .header__inner{
         display: flex;
         flex-direction: column;
         align-items: stretch;
     }
-    .nav__checkbox{
+    .nav-menu {
         display: block;
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0,0,0,0);
-        clip-path: inset(50%);
-        white-space: nowrap;
+    }
+    .nav_desktop {
+        display: none;
     }
     .nav__toggle{
         display: flex;
@@ -308,6 +312,10 @@
         height: 44px;
         padding: 8px;
         cursor: pointer;
+        list-style: none;
+    }
+    .nav__toggle::-webkit-details-marker {
+        display: none;
     }
     .nav__toggle-line{
         display: block;
@@ -315,13 +323,14 @@
         height: 2px;
         background-color: var(--color-dark);
     }
-    .nav__checkbox:focus-visible + .nav__toggle{
+    .nav__toggle:focus-visible {
         outline: 2px solid var(--color-primary);
+        outline-offset: 4px;
     }
-    .nav{
+    .nav-menu .nav {
         display: none;
     }
-    .nav__checkbox:checked ~ .nav{
+    .nav-menu[open] .nav {
         display: flex;
         flex-direction: column;
         flex-wrap: nowrap;

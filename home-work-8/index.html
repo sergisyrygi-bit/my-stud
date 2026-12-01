@@ -10,18 +10,12 @@
 <body>
     <header class="header">
             <div class="header__inner container">
-              <input
-               class="nav__checkbox"
-               type="checkbox"
-               id="nav-toggle"
-               aria-label="Показати або приховати меню"
-               aria-controls="site-navigation"
-               >
-               <label class="nav__toggle" for="nav-toggle" aria-hidden="true">
-                 <span class="nav__toggle-line"></span>
-                 <span class="nav__toggle-line"></span>
-                 <span class="nav__toggle-line"></span>
-               </label>
+              <details class="nav-menu">
+                <summary class="nav__toggle" tabindex="0" aria-label="Показати або приховати меню">
+                  <span class="nav__toggle-line"></span>
+                  <span class="nav__toggle-line"></span>
+                  <span class="nav__toggle-line"></span>
+                </summary>
                 <nav class="nav" id="site-navigation">
                     <a class="nav__link nav__link_active" href="#" aria-current="page">HOME</a>
                     <a class="nav__link" href="#">ABOUT</a>
@@ -29,6 +23,14 @@
                     <a class="nav__link" href="#">PROCESS</a>
                     <a class="nav__link" href="#">CONTACTS</a>
                 </nav>
+              </details>
+              <nav class="nav nav_desktop" aria-label="Основна навігація">
+                <a class="nav__link nav__link_active" href="#" aria-current="page">HOME</a>
+                <a class="nav__link" href="#">ABOUT</a>
+                <a class="nav__link" href="#">WORKS</a>
+                <a class="nav__link" href="#">PROCESS</a>
+                <a class="nav__link" href="#">CONTACTS</a>
+              </nav>
             </div>
     </header>
 
