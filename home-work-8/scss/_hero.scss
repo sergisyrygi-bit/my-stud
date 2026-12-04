@@ -1,0 +1,46 @@
+@use 'root';
+
+.hero {
+    background-color: root.$color-light;
+
+&__text{
+    max-width: 550px;
+    @include root.text-style(16px, 400, 164%);
+    color: root.$color-text;
+    padding: 60px 0 0 0 ;
+
+}
+    
+
+&__title {
+    @include root.text-style(48px, 500, 164%);
+    color: root.$color-dark;
+    margin: 0;
+    padding: 150px 0 0 0 ;
+
+}
+
+&__btn {
+    font-family: root.$font-main;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 164%;
+    color: root.$color-white;
+    background-color: root.$color-primary;
+    padding: 20px 60px;
+    border:none;
+    margin: 60px 0 140px 0;
+    cursor: pointer;
+    transition: background-color 200ms ease, transform 200ms ease;
+
+&:hover,
+&:focus-visible{
+    background-color: root.$color-btn;
+    transform: translateY(-2px);
+}
+&:focus-visible{
+    outline: 2px solid root.$color-dark;
+    outline-offset: 4px;
+}
+}
+}

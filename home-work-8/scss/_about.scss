@@ -1,0 +1,21 @@
+@use 'root';
+
+.about{
+    background-color: root.$color-background ;
+
+&__title{
+    @include root.text-style(32px, 500, 100%);
+    color: root.$color-dark;
+    padding: 115px 0 0 0 ;
+}
+&__text{
+    @include root.text-style(16px, 400, 164%);
+    color: root.$color-text;
+    padding: 50px 0 100px 0 ;
+}
+&__inner{
+    max-width: 540px;
+    margin: 0 auto;
+    text-align: center;
+}
+}

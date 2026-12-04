@@ -1,0 +1,29 @@
+$color-light: #EEEFF1;
+$color-background: #F9F9F9;
+$color-primary: #34547A;
+$color-dark: #000000;
+$color-text: #727272;
+$color-white: #FFFFFF;
+$color-btn: #2a4563;
+$container-width: 1110px;
+$font-main: 'Roboto', sans-serif;
+
+@mixin text-style($size, $weight, $line-height) {
+  font-family: $font-main;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+}
+
+:root {
+  --color-light: #{$color-light};
+  --color-background: #{$color-background};
+  --color-primary: #{$color-primary};
+  --color-dark: #{$color-dark};
+  --color-text: #{$color-text};
+  --color-white: #{$color-white};
+  --color-btn: #{$color-btn};
+
+  --container-width: #{$container-width};
+  --font-main: #{$font-main};
+}

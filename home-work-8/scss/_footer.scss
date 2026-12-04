@@ -1,0 +1,22 @@
+@use 'root';
+.footer{
+    background-color: root.$color-primary;
+
+&__inner{
+    color: root.$color-white;
+}
+&__text-name{
+    padding: 50px 0 20px 0 ;
+    font-family: root.$font-main;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 100%;
+}
+&__text{
+    padding-bottom: 50px;
+    font-family: root.$font-main;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 164%;
+}
+}

@@ -1,0 +1,15 @@
+@use 'root';
+.nav__link {
+    text-decoration: none;
+    color: root.$color-dark;
+    font-family: root.$font-main;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 164%;
+    padding: 0 25px;
+
+&_active {
+    color: root.$color-primary;
+    padding: 0 25px 0 0 ;
+}
+}

@@ -1,0 +1,83 @@
+@use 'root';
+@media (max-width: 400px) {
+    .nav__link,
+    .nav__link_active {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+}
+.nav-menu {
+    display: none;
+}
+
+.nav__toggle {
+    display: none;
+}
+
+.nav_desktop {
+    display: flex;
+}
+
+@media(max-width: 420px){
+    .header__inner{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .nav-menu {
+        display: block;
+    }
+    .nav_desktop {
+        display: none;
+    }
+    .nav__toggle{
+        display: flex;
+        align-self: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+        cursor: pointer;
+        list-style: none;
+    }
+    .nav__toggle::-webkit-details-marker {
+        display: none;
+    }
+    .nav__toggle-line{
+        display: block;
+        width: 24px;
+        height: 2px;
+        background-color: root.$color-dark;
+    }
+    .nav__toggle:focus-visible {
+        outline: 2px solid root.$color-primary;
+        outline-offset: 4px;
+    }
+    .nav-menu .nav {
+        display: none;
+    }
+    .nav-menu[open] .nav {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 4px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hero__btn {
+        transition-duration: 0.01ms;
+    }
+
+    .hero__btn:hover,
+    .hero__btn:focus-visible {
+        transform: none;
+    }
+}

@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: min(92%, 70rem);
+    max-width: var(--container-width);
+    margin: 0 auto;
+}

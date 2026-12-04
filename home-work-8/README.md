@@ -8,9 +8,36 @@
 
 - HTML5
 - CSS3
+- Sass/SCSS
 - Flexbox
 - CSS Grid
 - Методологія BEM
+
+## Структура SCSS
+
+- `scss/style.scss` — вхідний файл, який збирає всі модулі через `@use`.
+- Файли в папці `scss/` із префіксом `_` є частковими модулями секцій і елементів сторінки.
+- `_root.scss` містить SCSS-змінні та параметризований міксин `text-style`.
+- Файл `style.css` створюється Sass-компілятором із `scss/style.scss`.
+- Normalize також підключений до основного SCSS-файлу через модуль.
+
+## Компіляція
+
+Для компіляції SCSS у CSS з кореня проєкту виконати:
+
+```powershell
+npx.cmd sass .\home-work-8\scss\style.scss .\home-work-8\style.css
+```
+
+Для автоматичного оновлення під час редагування:
+
+```powershell
+npx.cmd sass --watch .\home-work-8\scss\style.scss:.\home-work-8\style.css
+```
+
+## Публікація
+
+- GitHub Pages: https://sergisyrygi-bit.github.io/my-stud/home-work-8/
 
 ## Адаптивність і рух
 
