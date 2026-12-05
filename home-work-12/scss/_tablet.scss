@@ -1,0 +1,206 @@
+@media (min-width: 769px) and (max-width: 1279px) {
+    .header {
+        padding-inline: clamp(16px, 2vw, 24px);
+    }
+
+    .hero {
+        padding: clamp(64px, 8vw, 96px) clamp(24px, 9.375vw, 120px);
+    }
+
+    .hero__content {
+        padding: clamp(96px, 12.5vw, 160px) 24px 32px;
+    }
+
+    .hero__title,
+    .cta__title {
+        font-size: clamp(48px, 6vw, 72px);
+    }
+
+    .hero__text,
+    .cta__text {
+        font-size: clamp(20px, 2.5vw, 32px);
+    }
+
+    .hero__actions {
+        padding-bottom: clamp(96px, 12.5vw, 160px);
+    }
+
+    .about {
+        padding: clamp(64px, 7vw, 96px) clamp(24px, 9.375vw, 120px);
+    }
+
+    .about__container {
+        flex-direction: column;
+        gap: 32px;
+        padding: clamp(24px, 5vw, 48px);
+    }
+
+    .about__image {
+        display: block;
+        width: 100%;
+        max-width: 484px;
+        max-height: 350px;
+        height: auto;
+        align-self: center;
+    }
+
+    .about__image-two,
+    .about__image-three {
+        display: none;
+    }
+
+    .about__content {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .services {
+        padding-inline: clamp(16px, 3vw, 24px);
+    }
+
+    .services__title {
+        padding-top: clamp(64px, 7.5vw, 96px);
+        padding-bottom: 32px;
+    }
+
+    .services__list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .service-card {
+        min-width: 0;
+    }
+
+    .reviews {
+        padding: clamp(64px, 7vw, 96px) clamp(24px, 9.375vw, 120px);
+    }
+
+    .reviews__container {
+        padding: clamp(24px, 5vw, 64px);
+    }
+
+    .reviews__title {
+        padding: 0;
+    }
+
+    .reviews__label {
+        padding: 8px 0 0;
+    }
+
+    .review {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding-top: 32px;
+    }
+
+    .review__author {
+        min-width: 0;
+    }
+
+    .review__author {
+        &:last-child {
+            grid-column: 1 / -1;
+        }
+    }
+
+    .faq {
+        padding: clamp(64px, 7vw, 96px) clamp(24px, 9.375vw, 120px);
+    }
+
+    .faq__container {
+        width: 100%;
+        padding:
+            clamp(32px, 5vw, 64px)
+            clamp(48px, calc(45.5vw - 302px), 280px);
+    }
+
+    .faq__list {
+        padding-top: clamp(24px, 4vw, 48px);
+    }
+
+    .cta {
+        padding: clamp(64px, 8vw, 96px) clamp(24px, 9.375vw, 120px);
+    }
+
+    .cta__container {
+        width: 100%;
+        padding: 0 clamp(24px, 5vw, 64px);
+    }
+
+    .cta__title {
+        padding-top: clamp(96px, 12.5vw, 160px);
+        text-align: center;
+    }
+
+    .cta__text {
+        padding-bottom: clamp(96px, 12.5vw, 160px);
+        text-align: center;
+    }
+
+    .cta__button {
+        margin-top: 24px;
+    }
+
+    .footer {
+        padding: 32px clamp(24px, 9.375vw, 120px);
+    }
+
+    .footer__container {
+        flex-direction: column;
+        gap: 32px;
+        padding-top: 0;
+    }
+
+    .footer__brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .footer__socials {
+        padding: 0;
+    }
+
+    .footer__container2 {
+        gap: 24px;
+        padding: 0 0 64px;
+    }
+}
+
+@media (min-width: 840px) and (max-width: 1099px) {
+    .services__list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .service-card {
+        &:last-child {
+            grid-column: 2 / 3;
+        }
+    }
+}
+
+@media (min-width: 1100px) and (max-width: 1279px) {
+    .services__list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .service-card {
+        &:last-child {
+            grid-column: auto;
+        }
+    }
+
+    .review {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .review__author {
+        &:last-child {
+            grid-column: auto;
+        }
+    }
+}

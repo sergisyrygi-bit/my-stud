@@ -1,0 +1,170 @@
+
+@media(max-width:360px){
+    .container{
+        padding: 0;
+    }
+    .header{
+        padding: 8px 12px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    .header__brand{
+        order: 1;
+        margin-right: auto;
+        flex-shrink: 0;
+    }
+    .header__toggle{
+        height: 24px;
+        width: 24px;
+        min-width: 24px;
+        flex-shrink: 0;
+        padding: 4px;
+        
+    }
+    .header__menu{
+        order: 2;
+        position: static;
+        margin-right: 8px;
+        display: block !important;
+        flex: 0 0 24px;
+        width: 24px;
+        min-width: 24px;
+        visibility: visible;
+        opacity: 1;
+    }
+    .header__button{
+        order: 3;
+    }
+    .header {
+        &:has(.header__menu[open]) {
+            padding-bottom: 260px;
+        }
+    }
+    .header__menu {
+        &[open] {
+            .header__dropdown {
+                position: absolute;
+                top: 52px;
+                left: 50%;
+                right: auto;
+                width: calc(100vw - 24px);
+                transform: translateX(-50%);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 4px;
+                padding: 8px 0 0;
+                background: none;
+                border: none;
+                box-shadow: none;
+            }
+        }
+    }
+    .header__dropdown-link{
+        padding: 12px;
+        white-space: nowrap;
+    }
+    
+     .about__image,
+     .about__image-two{
+        display: none;
+     }
+     .about__image-three{
+        display: block;
+        width: 100%;
+        height: auto;
+     }
+
+
+
+    .hero{
+        background-color: var(--color-dark-gray);
+        padding: 120px 8px ;
+    } 
+    .hero__title{
+        font-size: 36px;
+        text-align: center;
+        padding: 0;
+    }
+    .hero__text{
+        font-size: 18px;
+        color: var(--color-black);
+        
+    }
+    .hero__actions{
+        padding-top: 40px;
+        padding-bottom: 0;
+    }
+
+
+
+
+    .about{
+        padding: 0;
+    }
+
+
+
+
+    .services__title{
+        padding: 48px 0 20px 0 ;
+    }
+    .services__list{
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 48px;
+    }
+
+
+    .reviews{
+        padding: 0;
+    }
+    .reviews__title{
+        padding-top: 64px;
+    }
+    .review{
+        display: flex;
+        flex-direction: column;
+    }
+
+
+
+    .faq{
+        padding: 92px 0 48px 0 ;
+    }
+    .faq__container{
+        padding: 64px 24px;
+    }
+    .faq__list{
+        padding-top: 16px;
+    }
+
+
+
+    .cta__title{
+        font-size: 36px;
+        text-align: center;
+    }
+    .cta__text{
+        font-size: 24px;
+        padding: 8px 0 64px 0;
+    }
+    .cta__button{
+        width: 100%;
+    }
+    .cta__contacts{
+        text-align: center;
+    }
+
+
+
+    .footer{
+        padding: 32px;
+    }
+    
+
+
+
+
+}

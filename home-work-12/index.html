@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сергій Шевченко</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header container">
+        <span class="header__brand">Сергій Шевченко</span>
+        <ul class="header__nav">
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Про мене</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Послуги</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Відгуки</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Питання</a></li>
+            <li class="header__nav-item"><a class="header__nav-link" href="#">Контакти</a></li>
+            
+        </ul>
+        <details class="header__menu">
+            <summary class="header__toggle" aria-label="Відкрити або закрити меню">
+                <span class="header__toggle-line"></span>
+                <span class="header__toggle-line"></span>
+                <span class="header__toggle-line"></span>
+            </summary>
+            <nav class="header__dropdown" aria-label="Мобільна навігація">
+                <a class="header__dropdown-link" href="#">Про мене</a>
+                <a class="header__dropdown-link" href="#">Послуги</a>
+                <a class="header__dropdown-link" href="#">Відгуки</a>
+                <a class="header__dropdown-link" href="#">Питання</a>
+                <a class="header__dropdown-link" href="#">Контакти</a>
+            </nav>
+        </details>
+        <button class="header__button">
+            <span class="header__button-text">Записатися на консультацію</span>
+            <span class="header__button-text-short">Записатися</span>
+        </button>
+    </header>
+    <main class="main container">
+        <section class="hero" >
+            <div class="hero__container container__content">
+              <div class="hero__content ">
+                  <h1 class="hero__title">Простір, де можна видихнути</h1>
+                  <p class="hero__text">Психологічна підтримка для дорослих у Харкові — очно та онлайн.<br class="hero__text-break">Конфіденційно, дбайливо, без осуду.</p>
+              </div>
+              <div class="hero__actions">
+                  <button class="hero__button">Дізнатися більше</button>
+                  <button class="hero__button hero__button--primary">Записатися на консультацію</button>
+              </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="about__container container__content">
+                <img class="about__image" src="./foto/Image.png" alt="Чоловік в кріслі">
+                <img class="about__image-two" src="./foto/Image2.png" alt="Чоловік в кріслі">
+                <img class="about__image-three" src="./foto/Image3.png" alt="Чоловік в кріслі">
+                <div class="about__content">
+                    <h2 class="about__title">Простір, де важлива кожна деталь вашої історії</h2>
+                    <span class="about__label">Про мене</span>
+                    <p class="about__text">Мене звати Сергій Шевченко, я практикуючий психолог у Харкові з понад 8-річним досвідом роботи з дорослими. Працюю в інтегративному підході, поєднуючи когнітивно-поведінкову терапію та підхід, орієнтований на травму.</p>
+                    <p class="about__text">Кожна консультація — це конфіденційний простір без осуду, де можна говорити відкрито. Приймаю очно в Харкові та онлайн — для клієнтів з будь-якої точки світу.</p>
+
+                    
+                </div>
+            </div>
+        </section>
+        <section class="services">
+            <h3 class="services__title">Послуги</h3>
+            <div class="services__list">
+                <div class="service-card">
+                    <img class="service-card__icon" src="./foto/Icon.png" alt="icon" >
+                    <h4 class="service-card__title">Індивідуальна терапія</h4>
+                    <p class="service-card__text">Особисті сесії для дорослих, які хочуть краще розуміти себе та впоратися з труднощами.</p>
+                    <button class="service-card__button">Дізнатися більше</button>
+                </div>
+                <div class="service-card">
+                    <img class="service-card__icon" src="./foto/Icon.png" alt="icon" >
+                    <h4 class="service-card__title"> Консультації для пар</h4>
+                    <p class="service-card__text">Простір для пар, які прагнуть покращити стосунки та навчитися чути одне одного.</p>
+                    <button class="service-card__button">Дізнатися більше</button>
+                </div>
+                <div class="service-card">
+                    <img class="service-card__icon" src="./foto/Icon.png" alt="icon" >
+                    <h4 class="service-card__title">Онлайн-сесії</h4>
+                    <p class="service-card__text">Повноцінна підтримка у відеоформаті — з будь-якої точки світу, у зручний час.</p>
+                    <button class="service-card__button">Дізнатися більше</button>
+                </div>
+                <div class="service-card">
+                    <img class="service-card__icon" src="./foto/Icon.png" alt="icon" >
+                    <h4 class="service-card__title">Робота з тривогою</h4>
+                    <p class="service-card__text">Практичні інструменти для зниження тривожності та відновлення внутрішнього спокою.</p>
+                    <button class="service-card__button">Дізнатися більше</button>
+                </div>
+            </div>
+        </section>
+        <section class="reviews ">
+            <div class="reviews__container content__container">
+            <div class="reviews__header">
+                <h4 class="reviews__title">Що кажуть клієнти</h4>
+                <span class="reviews__label">Відгуки</span>
+            </div>
+            <div class="reviews__list">
+                <div class="review">
+                    <article    class="review__author">
+                        <p class="review__text">«Вперше за довгий час відчула, що мене справді чують. Дуже дякую за підтримку і спокій, які приносить кожна сесія.»</p>
+                      <div class="review__rating">  
+                        <img class="review__avatar" src="./foto/Shape.png" alt="Дівчина" height="40" width="40">
+                      <div class="review__rating-stars"> 
+                        <p class="review__name">Олена, 34 роки</p>
+                        <p class="review__description">Клієнтка, індивідуальна терапія</p>
+                      </div> 
+                      </div>
+                    </article>
+                    <article    class="review__author">
+                        <p class="review__text">«Сергій вміє створити атмосферу довіри з перших хвилин. Ми нарешті навчились чути одне одного.»</p>
+                       <div class="review__rating">
+                        <img class="review__avatar" src="./foto/Shape.png" alt="Дівчина" height="40" width="40">
+                        <div class="review__rating-stars"> 
+                        <p class="review__name">Марина та Ігор</p>
+                        <p class="review__description">Клієнти, консультації для пар</p>
+                       </div>  
+                       </div>
+                    </article>
+                    <article    class="review__author">
+                        <p class="review__text">«Онлайн-формат виявився дуже зручним. Відчуваю менше тривоги і більше впевненості у щоденних справах.»</p>
+                       <div class="review__rating">
+                        <img class="review__avatar" src="./foto/Shape.png" alt="Дівчина" height="40" width="40" >
+                        <div class="review__rating-stars"> 
+                        <p class="review__name">Дмитро, 28 років</p>
+                        <p class="review__description">Клієнт, онлайн-сесії</p>
+                       </div>
+                       </div>  
+                    </article>
+                </div>
+            </div>
+            </div> 
+        </section>
+        <section class="faq">
+            <div class="faq__container container__content">
+                <h4 class="faq__title">Часті запитання</h4>
+                <span class="faq__label">Питання</span>
+                <div class="faq__list">
+                <details class="faq__item">
+                    <summary class="faq__question">Як проходить перша консультація?
+                    </summary>
+                    <p class="faq__answer">Перша зустріч триває 50 хвилин. Ми обговорюємо ваш запит, знайомимось і визначаємо, як я можу бути корисним. Жодного тиску — тільки спокійна розмова.</p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">Чи це конфіденційно?</summary>
+                    <p class="faq__answer">Так, всі розмови з клієнтом є конфіденційними. Я дотримуюся найвищих стандартів конфіденційності та етики професійної практики.</p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">Онлайн чи очно?</summary>
+                    <p class="faq__answer">Ми пропонуємо як онлайн, так і очні сесії. Ви можете обрати зручний для вас формат.</p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">Скільки коштує консультація?</summary>
+                    <p class="faq__answer">Вартість консультації залежить від типу послуг та тривалості сесії. Ви можете отримати детальну інформацію, звернувшись до мене або переглянувши наш прайс-лист.</p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">Скільки триває робота з психологом?</summary>
+                    <p class="faq__answer">Тривалість терапевтичного процесу залежить від індивідуальних потреб клієнта. Зазвичай, для досягнення помітних результатів потрібно виконати від 6 до 12 сесій, але це може vary в залежності від конкретної ситуації.</p>
+                </details>
+                </div>
+            </div>
+        </section>
+        <section class="cta">
+            <div class="cta__container container__content">
+                <h4 class="cta__title">Готові зробити перший крок?</h4>
+                <p class="cta__text">Залишились питання чи хочете записатись? Пишіть або телефонуйте — відповім особисто протягом дня.</p>
+            </div>
+            <button class="cta__button">Записатися на консультацію</button>
+            <div class="cta__contacts">
+                <p class="cta__contacts-text"><a class="cta__link" href="tel:+380 XX XXX XX XX ">+380 XX XXX XX XX </a> · Telegram: <a class="cta__link" href="https://t.me/shevchenko_psy" target="_blank">@shevchenko_psy</a> · Харків, Україна</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer container">
+        <div class="footer__container container__content">
+        <div class="footer__brand">
+            <p class="footer__name">Сергій Шевченко</p>
+            <div class="footer__socials">
+                <img class="footer__social" src="./foto/XLogo.png" alt="" height="24" width="24">
+                <img class="footer__social" src="./foto/Instagram.png" alt="" height="24" width="24">
+                <img class="footer__social" src="./foto/youtube.png" alt="" height="24" width="24">
+                <img class="footer__social" src="./foto/inlogo.png" alt="" height="24" width="24">
+            </div>
+        </div>
+        <div class="footer__container2">
+        <div class="footer__column">
+            <h5 class="footer__title ">Навігація</h5>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="#">Про мене</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Послуги</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Відгуки</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Питання</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Контакти</a></li>
+            </ul>
+        </div>
+        <div class="footer__column">
+            <h5 class="footer__title footer__title-pos">Послуги</h5>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="#">Індивідуальна терапія</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Консультації для пар</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Онлайн-сесії</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Тривога та стрес</a></li>
+            </ul>
+        </div>
+        <div class="footer__column">
+            <h5 class="footer__title footer__title-contact">Контакти</h5>
+            <ul class="footer__list">
+                <li class="footer__item"><a class="footer__link" href="tel:+380 XX XXX XX XX ">+380 XX XXX XX XX </a></li>
+                <li class="footer__item">Telegram:<a class="footer__link" href="https://t.me/shevchenko_psy" target="_blank">@shevchenko_psy</a></li>
+                <li class="footer__item"><a class="footer__link" href="#">Харків, Україна</a></li>
+            </ul>
+        </div>
+        </div>
+    </div>
+    </footer>
+</body>
+</html>

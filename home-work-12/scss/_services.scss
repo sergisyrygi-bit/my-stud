@@ -1,0 +1,62 @@
+@use 'mixins' as *;
+
+.services{
+    padding: 0 24px ;
+}
+.service-card{
+    background-color: var(--color-beige);
+    padding: 24px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-border);
+    
+   
+}
+.services__title{
+    color: var(--color-green);
+    line-height: 120%;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 96px 0px 32px 0px;
+}
+.services__list{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-bottom: 96px;
+}
+.service-card__icon{
+    width: 100%;
+    max-width: 26.67px;
+    max-height: 26.67px;
+    color: var(--color-green);
+}
+.service-card__title{
+    color: var(--color-green);
+    line-height: 120%;
+    font-size: 24px;
+    font-weight: 600;
+    margin:0;
+    padding-top: 24px;
+}
+.service-card__text{
+    color: var(--color-brown);
+    line-height: 140%;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 8px;
+   
+}
+.service-card__button{
+    @include button-base(
+        var(--color-cream),
+        var(--color-green),
+        1px solid var(--color-green)
+    );
+    margin-top: 16px;
+    max-width: 160px;
+}

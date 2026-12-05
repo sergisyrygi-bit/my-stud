@@ -1,0 +1,49 @@
+@use 'mixins' as *;
+
+.header{
+    background-color: var(--color-white);
+    padding: 0px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.header__brand{
+    color:var(--color-green);
+    line-height: 140%;
+    padding: 35px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.header__nav{
+    display: flex;
+
+}
+.header__nav-item{
+    list-style: none;
+    padding: 8px;
+}
+.header__nav-link{
+    text-decoration: none;
+    color: var(--color-brown);
+    font-size: 14px;
+    line-height: 100%;
+    font-weight: 600;
+}
+.header__nav-link {
+    &:hover,
+    &:focus,
+    &:active {
+        color: var(--color-emerald);
+    }
+}
+.header__button{
+    @include button-base(var(--color-teal), var(--color-light-gray));
+}
+.header__button-text-short{
+    display: none;
+}
+.header__menu{
+    display: none;
+}
+

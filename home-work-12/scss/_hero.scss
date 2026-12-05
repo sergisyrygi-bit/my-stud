@@ -1,0 +1,60 @@
+@use 'mixins' as *;
+
+.hero{
+    background-color: var(--color-medium-gray);
+    padding: 96px 120px;
+}
+.hero__container{
+    margin: 0 auto;
+    background-color: var(--color-dark-gray);
+    
+}
+.hero__content{
+    max-width: 1152px;
+    margin: 0;
+    padding:160px 24px 32px 24px;
+}
+.hero__title{
+    color: var(--color-green);
+    line-height: 120%;
+    font-size: 72px;
+    font-weight: 700;
+    margin:0;
+   
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+.hero__text{
+    color: var(--color-brown);
+    line-height: 120%;
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero__actions{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-bottom: 160px;
+}
+.hero__button{
+    @include button-base(
+        var(--color-cream),
+        var(--color-green),
+        1px solid var(--color-green)
+    );
+    
+}
+.hero__button--primary{
+    background-color: var(--color-teal);
+    color: var(--color-light-gray);
+    border: none;
+}
+
+
+

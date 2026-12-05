@@ -1,0 +1,19 @@
+
+
+.hero__button,
+.service-card__button,
+.cta__button {
+    &:hover {
+        background-color: var(--color-button-hover);
+        cursor: pointer;
+    }
+}
+
+.header__button,
+.hero__button--primary {
+    &:hover {
+        background-color: var(--color-black);
+        color: var(--color-beige);
+        cursor: pointer;
+    }
+}
