@@ -7,16 +7,10 @@
 }
 &__text-name{
     padding: 50px 0 20px 0 ;
-    font-family: root.$font-main;
-    font-weight: 400;
-    font-size: 21px;
-    line-height: 100%;
+    @include root.text-style(21px, 400, 100%);
 }
 &__text{
     padding-bottom: 50px;
-    font-family: root.$font-main;
-    font-weight: 400;
-    font-size: 13px;
-    line-height: 164%;
+    @include root.text-style(13px, 400, 164%);
 }
 }
