@@ -236,6 +236,9 @@
         flex-direction: column;
         padding-top: 64px;
         padding-bottom: 0;
+        padding-right: 0;
+        width: 100%;
+        min-width: 0;
     }
     .footer__title{
         padding: 0;
